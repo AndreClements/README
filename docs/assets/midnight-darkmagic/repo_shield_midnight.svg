@@ -3,7 +3,7 @@
 <!-- Config: tools/badges/midnight_darkmagic.yaml -->
 <svg width="520" height="64" viewBox="0 0 520 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
   <title id="t">CII: A Pragmatics of Engagement — shield</title>
-  <desc id="d">midNight darkMagic • CII • v4.3.0 • theMachine(s)</desc>
+  <desc id="d">midNight darkMagic • CII • v4.3.1 • theMachine(s)</desc>
   <style>
     @font-face {
       font-family: 'IBM Plex Mono';
@@ -17,5 +17,5 @@
   <rect x="0" y="0" width="520" height="64" rx="10" fill="#0B0F14"/>
   <rect x="12" y="12" width="496" height="40" rx="10" fill="none" stroke="#9AA3AF" stroke-width="1.2"/>
   <text x="20" y="28.16" fill="#E6EAEF" style="font-size:14px;">A Pragmatics of Engagement</text>
-  <text x="20" y="48.0" style="font-size:11px;"><tspan fill="#DFCFFF">CII</tspan><tspan fill="#9AA3AF"> • v4.3.0 • theMachine(s)</tspan></text>
+  <text x="20" y="48.0" style="font-size:11px;"><tspan fill="#DFCFFF">CII</tspan><tspan fill="#9AA3AF"> • v4.3.1 • theMachine(s)</tspan></text>
 </svg>

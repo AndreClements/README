@@ -18,7 +18,7 @@
 
   <!-- Text block (left) -->
   <text x="44" y="84" fill="#E6EAEF" style="font-size:29px;">A GENERAL THEORY OF MACHINES</text>
-  <text x="44" y="118" style="font-size:18px;"><tspan fill="#DFCFFF">CII</tspan><tspan fill="#9AA3AF">: A Pragmatics of Engagement — v4.3.0 • theMachine(s)</tspan></text>
+  <text x="44" y="118" style="font-size:18px;"><tspan fill="#DFCFFF">CII</tspan><tspan fill="#9AA3AF">: A Pragmatics of Engagement — v4.3.1 • theMachine(s)</tspan></text>
   <text x="44" y="160" style="font-size:14px;"><tspan fill="#5DF1D8">as-if</tspan><tspan fill="#9AA3AF"> / </tspan><tspan fill="#5DF1D8">if-not</tspan><tspan fill="#9AA3AF"> / </tspan><tspan fill="#5DF1D8">and-yet</tspan><tspan fill="#9AA3AF"> — </tspan><tspan fill="#CAE48E">risk_index</tspan><tspan fill="#FFB9DC"> = </tspan><tspan fill="#DFCFFF">complexity</tspan><tspan fill="#FFB9DC">×</tspan><tspan fill="#DFCFFF">power</tspan><tspan fill="#FFB9DC">×</tspan><tspan fill="#DFCFFF">distance_from_wetware</tspan></text>
 
   <!-- Constellation diagram (right) -->

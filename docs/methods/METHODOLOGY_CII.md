@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="../assets/midnight-darkmagic/repo_shield_midnight.svg" alt="CII: A Pragmatics of Engagement — v4.3.0 • theMachine(s)" width="520">
+  <img src="../assets/midnight-darkmagic/repo_shield_midnight.svg" alt="CII: A Pragmatics of Engagement — v4.3.1 • theMachine(s)" width="520">
 </p>
 
 # A General Theory of Machines: A Pragmatics of Engagement
@@ -17,7 +17,7 @@
 > **Contract:**
 > ```yaml
 > title: "A General Theory of Machines: A Pragmatics of Engagement"
-> version: "4.3.0"
+> version: "4.3.1"
 > status: "Active"
 > intent: >
 >   A Computational Intelligence Integrity (CII) governance methodology for a human-OS repository of sorts.
@@ -26,6 +26,9 @@
 >   gates, context management strategy, exception handling patterns, session
 >   continuity protocol, and lessons-learnt surfacing for all CII operations.
 > emerged_from: >
+>   v4.3.1 → §7.5 Labelled References: numbered references carry a textual label
+>   in prose meant for people (Operator working rule, 2026-12-01, raised during the
+>   Ways and Holding bootstrap; drafted by Claude Code / claude-opus-5-5).
 >   v4.3.0 → identity gradient governance: succession fail-safe + identity_event
 >   schema, canary probes, n-valent identity (envelope v1.3, provenance_ledger v1.2);
 >   machine refusal given a ledger home (ci_write_permissions v0.2.0, typed_coauthorship
@@ -478,6 +481,12 @@ Generalised from [PROTOCOL__lib_research.md §7](../protocols/PROTOCOL__lib_rese
 - The session has spent more tokens on context loading than on output generation
 - You are building "background understanding" rather than executing a specific task
 - You are at L2 depth and tempted to go deeper
+
+### 7.5 Labelled References (the Reader's Context)
+
+Context is finite for readers too. A numbered reference (`C09`, `P02`, `E13`, `§5.3`) is an address, not a meaning: resolving it costs the reader a lookup the writer could have spared. Pair every numbered reference with a textual or semantic label: "the money case (C09)", "the cost proposition (P02)", "the independence ladder (§5.3)". The ID keeps traceability; the label carries sense. This applies to prose meant for people (replies, handoffs, ledger notes, commit messages). Machine-parsed fields, such as ID columns and YAML keys, are exempt: there the ID is the datum.
+
+*Operator working rule, 2026-12-01: "we a[re] not `gw-basic interpreters'".*
 
 ---
 
