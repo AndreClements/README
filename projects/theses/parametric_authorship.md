@@ -32,9 +32,11 @@
 > **Plain-English abstract (120 words).**
 > This thesis shifts authorship from "making a thing" to **designing rules** that reliably produce families of things. Meaning isn't only in a finished picture or paragraph; it's in the **mapping** from rules to outputs. I call the stack where rules live the **hyperstrate** (tools, defaults, policies). I formalise an author's role as a **Parametric Author Function (PAF)**—the way a person shapes a system's sensitivity to change—then test it in a practice-led case study. A small governance kit (assembly header, provenance ledger, circuit breaker) keeps dignity, consent, and refusal front-and-center. The result is a practice that privileges **decisions over spectacle**, and a critique method that measures **invariants** (what stays stable) and **designed transitions** (what changes on purpose).
 
-**Working axioms: A0–A7 (see §2.5).**
+**Working axioms: A0′ (meta), A0–A8 (see §2.5).**
 
-**Parametric Authorship (PA)** recasts creative agency... from content inscription to **rule design across strata**. In a maculate, computationally entangled milieu, the decisional locus moves to constraints, ranges, contracts, and locks that shape families of outcomes. This work formalises: (i) the **Hyperstrate**—the superposed layer of tools, defaults, policies, logistics on which PA operates; (ii) a **Parametric Author Function (PAF)** modelling agency as sensitivity-shaping under contract; and (iii) a **Parametric Semiotic Triangle** in which meaning is borne by mappings, not tokens. A dignity-preserving governance stack (assembly header, agentic envelope, provenance ledger, circuit breaker) is specified and tested in practice-led case studies. The thesis argues that **execution is the fourth dimension of form**: agency proves itself by invariants under small perturbations and designed transitions under declared shocks.
+> **Draft expansion, 28 November 2026:** Liminalysis and Landscapification extend the account of meaning into situated encounter (§3.3.1–§3.3.4) and a proposed studio probe (§4.4.1). The expansion is conceptual and methodological; it reports no completed perceptual study. Sources, limits and counter-reading: [integration research note](../../staging/research/research__liminalysis_landscapification.md).
+
+**Parametric Authorship (PA)** investigates creative agency through **rule design across strata**, alongside inscription and situated judgement. In a maculate, computationally entangled milieu, constraints, ranges, contracts and locks shape families of outcomes. This work develops: (i) the **Hyperstrate**, the layer of tools, defaults, policies and logistics on which PA operates; (ii) a **Parametric Author Function (PAF)** modelling agency as sensitivity-shaping under contract; and (iii) a **Parametric Semiotic Triangle** locating meaning in mappings, artefacts and situated encounters. A dignity-preserving governance stack supports proposed practice-led probes. The thesis argues that **execution is the fourth dimension of form**. Invariants, designed transitions and consequential differences of encounter provide distinct questions through which that proposition can be examined.
 
 # 1. Introduction — From Marks to Maps
 
@@ -45,9 +47,10 @@ Traditional authorship imagines a bounded maker inscribing determinate marks. **
 1. What constitutes an authorial act where outputs are *families*, not singulars?
 2. How does meaning stabilise when the sign vehicle is **generated under constraint**; what is the semiotic status of the constraint system?
 3. Which governance/pedagogical protocols sustain **sovereignty, safety, dignity** when host defaults and opaque models are silent co-authors?
+4. Which compositional decisions sustain consequential differences of reading, and how can a work remain perceptually open while particular relationships become more definite?
 
 **Hypothesis (operational)**
-Agency and meaning in PA are legible and defensible at the level of **rule specification, sensitivity control, and auditable provenance**. The critical unit is the **mapping** and its **stability under perturbation**.
+Agency in PA can be investigated through **rule specification, sensitivity control, situated decisions and auditable provenance**. The mapping and its stability under perturbation form one critical unit. Meaning arising in encounter requires attention to consequential differences, including bodily and affective responses, with its own scope and evidence (§3.3.1–§3.3.4).
 
 # 2. Definitions & Scope
 
@@ -79,8 +82,8 @@ Agency and meaning in PA are legible and defensible at the level of **rule speci
 * **A0 — Equation-as-Machine.** `equation ≡ language_machine`
   (A formal expression is an executable grammar; reading = running.)
 
-* **A1 — Map-over-Mark.** `meaning := invariants(P → A)`
-  (Meaning is borne by stable features of the mapping from parameters to artifacts.)
+* **A1 — Map-over-Mark.** `mapping-meaning := invariants(P → A)`
+  (Names the stable features of the parameter-to-artefact mapping investigated by PA. This is one locus of meaning; the definition does not exhaust material specificity, designed transitions or consequential differences in encounter. Scope repair, 28 November 2026, **ratified by the operator the same day** ([sceptic pass](../../staging/reflections/sceptic_pass__liminalysis_2026-11-28__anthropic.md), M5); see §3.3.1.)
 
 * **A2 — Execution-First Form.** `form₄ᴰ := (geometry, material, time, execution)`
   (The fourth dimension of form is execution; proofs live in runs, not statements.)
@@ -107,6 +110,7 @@ Agency and meaning in PA are legible and defensible at the level of **rule speci
 C1: `if feature_overlap(artifact, source) ≤ τ then translation; else transplantation (blocked)`
   (Translation ≻ transplantation: operations exceeding extraction ceiling τ are disallowed.)
 C2: `merge := quorum + dissent` (minority views persist as first-class artifacts).
+C3: Meaning can also be borne by designed transitions and by consequential differences arising in execution or encounter. A reading discovered later need not have been designed earlier (§3.3.1).
 
 ## 2.6 Delimitations (what this work does and does not claim)
 
@@ -174,13 +178,15 @@ Define `Invₑ(P,ℱ) := clamp₍₀,₁₎[ 1 − (max_{‖ΔP‖≤ε} ‖ℱ(
 Define `R(C,E) ∈ [0,1]` as a run-readiness/risk governor derived from declared constraints `C` and environment `E`.
 Unless stated otherwise, `‖·‖` denotes the L2 norm and `𝔼_G` denotes expectation over stochastic elements in the generator.
 
+**Scope of the score (28 November 2026).** Auth★ combines the selected features and declared conditions of a run; it is not a total measure of authorship or artistic value. In particular, perceptual openness (§3.3.1) must not be coded as instability and penalised merely because an interpretation changes. The choice of `ℱ`, the baseline and the perturbation domain needs justification before comparison. No validated scalar measure of consequentiality is supplied here.
+
 ## 3.3 Parametric Semiotic Triangle
 
 Extend Saussure/Peirce to generated media:
 
 * **Vertex 1 — Rule Manifold $\mathcal{P}$** (e.g., *Language Card* rules).
 * **Vertex 2 — Generated Vehicle Family $\mathcal{A}$** (instances).
-* **Vertex 3 — Interpretant Field $\mathcal{I}$** (audience inference of the mapping).
+* **Vertex 3 — Interpretant Field $\mathcal{I}$** (situated interpretations, including but exceeding audience inference of the mapping).
 
 Meaning stabilises as:
 
@@ -188,6 +194,64 @@ Meaning stabilises as:
 * **Designed transitions:** features that change predictably under intentional shocks.
 * **Style:** curvature of $\mathcal{P}$ as perceived via $\mathcal{A}$ (how features bend to parameter movement).
 * **Non-exhaustion premise:** The triangle models relations of access, not the object in full.
+
+### 3.3.1 Liminalysis: stability and consequential difference
+
+In *Liminalysis v0.0.2* (30 October 2026), I describe an attention to possibilities that emerge when forms and their relationships resist settling into singular identities. The subsequent formulation, on 31 October, makes the operative judgement explicit: **discretion in consequential interpretive alternatives**. Cultivation, disruption and release are available responses; consequence helps navigate their value without deciding it in advance. A clip can become an eye while remaining available as a clip. The work of the distinction lies in what changes around it: attachment becomes gaze; neighbouring forms acquire a different orientation or agency. Two names for an otherwise unchanged relation would establish less.
+
+The criterion is **consequentiality**. What does a reading enable, inhibit or reorganise? It may change apparent scale, figure and ground, the duration of an encounter, or the felt relation between constituent forms. These are questions about particular encounters. The artist's explanation supplies one possible context; it cannot establish that an unaided viewer encounters the same relations.
+
+Nor must a second object be named. Tightness, intimacy, hesitation or a change of apparent distance can matter before their verbal account arrives. What may *not* be there belongs to the inquiry too: an anticipated relation can fail to appear, or an ordinary thing can remain sufficient. Multiplicity is an available outcome, not an admission condition.
+
+This puts pressure on A1's earlier definition of meaning as invariants. The narrow definition above preserves what a perturbation test can investigate while leaving other bearers of meaning available. A materially stable work may support changing readings; a stable compositional relationship may help those readings remain available. **Stability of a supporting relation and stability of an interpretation are different claims.** Neither implies the other, and a repertoire of readings need not itself be fixed in advance.
+
+An analogue work needs no computational generator to raise this question. The generative decisions can include emphasis within a mark, erasure, juxtaposition, scale and the decision to stop. The viewer's shifting encounter adds another process. Let `a` name a particular artefact and let `H(a, v, c, t)` name a situated reading event, with viewer `v`, context `c` and time `t`. This is bookkeeping, not a validated predictive model. A family of generated artefacts and a family of encounters with one artefact must remain distinguishable.
+
+The readings can alternate, or remain co-present: a raft and a chameleon may be available in the same look. `H` does not require a single selected identity. Identity and scale also need distinguishing. The object may remain recognisable while the kind or extent of world it inhabits changes. These are possibilities of encounter, not claims that distinct perceptual mechanisms have been experimentally established.
+
+The duration need not promise a final identity. This differs from the specific separation–threshold–reincorporation sequence Turner presents through van Gennep: the present inquiry need not end by installing a new settled status. The comparison concerns that schema, without equating an artistic encounter with ritual passage or reducing Turner's wider account to transition alone. [Turner, “Liminality and Communitas” (1969), opening section](https://faculty.trinity.edu/mbrown/whatisreligion/PDF%20readings/TurnerVictor-%20Liminality%20and%20Communitas.pdf).
+
+The author can arrange a viewing condition or offer a note, but cannot thereby set the reader's recognition as a parameter under authorial control. A chosen display distance may belong in `P`; an encountered condition may belong in `E`; a binding access limit belongs in `C`. Classification follows the declared run. Subsequent encounters may change the context of the next act of making without being reduced to controls of the first.
+
+### 3.3.2 Selective resolution and the account of a decision
+
+A composition may become more definite in one respect so that another remains open. An edge given greater emphasis can organise a passage without deciding everything the passage can become. Refinement can redistribute force within an existing mark. More detail, fewer marks and greater finish are therefore inadequate proxies for the decision being made.
+
+The possibility also runs the other way. A refinement may suppress an alternative worth keeping; a disruption may destroy the relations that made alternatives available at all. Compositional resolution and interpretive closure should be assessed separately. Liminalysis proposes no obligation to keep a work perpetually unresolved, and makes no claim that ambiguity is sufficient for artistic success.
+
+Deleuze's discussion of the diagram offers a useful neighbouring problem: disruption can clear a pictorial possibility, while remaining in catastrophe is itself a danger. The concern here with maintaining several consequential readings is a further proposition, rather than a conclusion borrowed from that account. [Deleuze, painting seminar, 31 March 1981, trans. Stivale](https://deleuze.cla.purdue.edu/lecture/lecture-01/).
+
+The artist's reason remains open to interrogation too. A retrospective explanation can make a relation newly appreciable without proving that it caused the work. For A8, distinguish what was intended, what was encountered, what was subsequently retained and what was deliberately disrupted. Answerability attaches to those situated decisions as well as to the initial choice of a rule. It does not require clairvoyance, ownership of every subsequent interpretation, or a justification for exercising the right to stop.
+
+Chance alone is not composition. Its uptake can be: a discovered relation is retained, reweighted or worked against, and changes the conditions of the next mark. This makes authorship iterative. A later decision can be consequential without becoming an earlier intention.
+
+Pisters' neuro-image offers a cinematic comparison, particularly its account of future-oriented recombination. Applying that vocabulary to a still drawing is a declared transposition. It supplies no neurological verification of a viewer's response. [Pisters, “Flashforward: The Future is Now” (2011), §§VI–VII](https://patriciapisters.com/wp-content/uploads/2023/10/ds_flashforward.pdf).
+
+“Cinema-of-the mind” is already present in my artist's statement dated 15 May 2022, where it appears alongside a reference to Pisters. The phrasing is documented in that statement; it is not offered here as a Deleuze quotation or a claim to original coinage. [“Vita-Socio-Anarcho”, herri #07](https://herri.org.za/7/andre-clements/).
+
+### 3.3.3 Landscapification: where a reading can move
+
+[Landscapification](../../docs/landscapifications/LANDSCAPIFICATION_INIT.md) renders body–world continuity as a field of forces, contracts, residues and voids. A figure becoming terrain is one instance. The wider operation makes relations appreciable as distances, pressures, routes, boundaries and impediments. A studio's timetable and a body's availability can shape that terrain as materially as a support or a tool.
+
+Liminalysis asks how that field may reorganise during encounter. Something read as background can acquire force; a fold can change the apparent scale of what surrounds it. A small, ordinary object may continue to orient the viewer while its surroundings become uncertain. The source's canoe need not cease to be a canoe for the world around it to become difficult to locate.
+
+This admits the question of a metaphysical landscape: a field whose relations concern possibility, absence or modes of being. What becomes available when we encounter it as landscape? Spatial organisation can help us describe the reading without becoming a new admission test for landscape art. Operational seeing can open metaphysical questions; the designation leaves them available for further argument.
+
+The practice also runs in both directions: body into painted terrain, actual landscapes through the compositional processes used for bodies, and body again through those operators. What travels is a way of working; its return can change the next decisions. [Spans](../../docs/models/spans.md) adds another possibility: a boundary may act as skin, sensor, screen or interface. Its material persistence can support changes in what it permits, with difference retained across the crossing.
+
+Continuity also carries a limit. A person participating in a field retains bodily particularity and the right to refuse; a void may be an access boundary rather than an invitation to fill it. Formal continuity grants no general permission to flatten differences. A3 and A5 remain operative when a terrain appears continuous.
+
+Three questions orient the assessment: what supports the reading (epistemic); what the forms can be or do within it (ontological); and what comes to matter, to whom, at what cost (axiological). The same questions can travel from the interior of a work to a sequence or an oeuvre. Each move needs its own evidence. A productive reading inside one drawing supplies no automatic warrant for a claim about a paradigm.
+
+### 3.3.4 The weave: discretion within a changing field
+
+These connections follow a particular problem. A decision changes a mark's relations; those relations organise a field; an encounter may disclose possibilities within that organisation; some possibility, once encountered, can change the next decision. Parametric Authorship, Landscapification and Liminalysis address different parts of that recursive movement. Their connection is neither a compulsory sequence of stages nor a claim that any of them accounts for the whole.
+
+Discretion is the hinge. Consequentiality makes a difference available to judgement; it does not settle whether the difference should be cultivated. Landscapification gives that judgement a situated field, including pressures and permissions. Parametric Authorship makes the shaping and subsequent uptake answerable. CII bears on the integrity of this account: an interpretation may be productive while a claim about its source is false. Its factual claim must be corrected even if an imagined possibility is retained as such.
+
+The allocation of determination is therefore local. Clarifying a hand may organise scale while closing a terrain reading; strengthening a large shape may leave smaller relations more available. Those are different possible consequences, not opposite sides of a universal rule favouring clarity or blur. The existing Landscapification seed already states the allocation in its own words: “*meticulous blur* at negotiated boundaries; sharp code-lines only where intent is explicit” ([LANDSCAPIFICATION_INIT §4](../../docs/landscapifications/LANDSCAPIFICATION_INIT.md)). Meticulous blur and selective incision make room for this discretion. The expansion supplies a more explicit question about their effects.
+
+The same care applies to an explanatory text. It can emerge because a work is worthy of sustained attention and then become consequential in a later encounter. Its value need not make it a prerequisite for the first encounter. What an account can do, what a work requires, and what a reader is willing to give remain distinguishable.
 
 ## 3.4 Dignity Across the Hyperstrate
 
@@ -286,7 +350,7 @@ An adapter `κ:S_impl→S_iface` is admissible iff
 
 Primary case: **[TBD — case study pending]** implementing rule extraction, locks, and self-audit. Candidate: *Threshold Mechanics and the Claude Constitution* *(../workbench/sketch\_\_threshold\_mechanics\_claude\_constitution.md)* — a critical commentary on Anthropic's AI constitution developed collaboratively between human operator and AI instance, testing parametric co-authorship in document synthesis. Secondary micro-studies probe host-default tilt and parameter sensitivity.
 
-> **Realised practice-led companion (2026-06-26):** a practice-led case study now fills this slot — [parametric_authorship_masters.md](parametric_authorship_masters.md), *Composed, Not Generated*, reading the Objectification Workshop and the layered-averaging works (Eve Song, University of Pretoria) through the apparatus above. It cites this thesis rather than re-deriving it.
+> **Practice-led companion, status corrected 28 November 2026:** [parametric_authorship_masters.md](parametric_authorship_masters.md), now titled *Felt Beauty and Legible Constraint*, develops the Objectification Workshop and layered-averaging case. The workshop took place on 7 August 2026, but research use of its room remains uncleared in the practice records. The companion's conceptual apparatus is available by reference; its existence does not establish validated workshop findings. The Liminalysis comparison and proposed probe add no participant data.
 
 ## 4.2 Instruments
 
@@ -310,6 +374,18 @@ Artifacts (drafts, revisions, final outputs), rule specifications, mapping notes
 * **Host-switch invariance:** Swap `S_impl` (e.g., two LLM hosts). If adapters exist, decision-level invariants must persist (±ε).
 * **Refusal liveness:** Trigger `exit()` mid-pipeline; verify no further extraction occurs and ledger records refusal with reasons.
 * **Defaults drift audit:** Change host defaults; `header.defaults_digest` must change; `lint` must re-run and either PASS or BLOCK.
+
+### 4.4.1 Consequentiality and selective resolution: a proposed probe
+
+Begin with an encounter before the explanatory text. Where useful, allow a first sweep without an immediate demand for an account, following the practice in [Spans, §8](../../docs/models/spans.md). Record a particular relation, the readings it appears to support, and the difference those readings make. An ordinary, unchanged reading belongs in the record too.
+
+Consider one bounded variation: emphasis in a mark, a softened boundary, an interval, sequence, viewing distance or the presence of an explanatory note. Before making it, state what may become available and what may be lost. Compare on a reversible study or an alternative arrangement where practical. Subsequent accounts should distinguish prospective expectation from retrospective discovery.
+
+For each comparison, retain the material or textual anchor; what changes and what holds; the scale of the claim; whose encounter is reported; and the intervention's outcome. Separate unaided encounter from encounter after a note. Text may legitimately be part of the work, but that makes the claim one about the composite encounter. A reading that arrives only after instruction cannot be reported as spontaneous recognition.
+
+The scoped proposition is that, in specified cases, increasing determination in one relationship can sustain openness in another. Evidence against a particular intervention includes losing the alternative, finding no relational difference between the proposed readings, or finding that the explanation supplies every consequential feature. None of these establishes that the work is bad. They constrain the claim being tested. Refusal, an inconclusive response and the decision to stop are admissible outcomes.
+
+This protocol has been drafted, not run. It yields situated comparisons rather than a universal ambiguity score. Wider claims about an oeuvre or a paradigm require further cases and encounters.
 
 ## 4.5 Validity & Limits
 
@@ -481,9 +557,9 @@ class MaterialAdapter implements SovereignInterface:
 
 # 7. Semiological Analysis — Propositions
 
-**P1.** In PA, the sign’s primary bearer is the **mapping** $(\mathcal{P}\to\mathcal{A})$, not any instantiated token.
+**P1.** PA investigates the **mapping** $(\mathcal{P}\to\mathcal{A})$ as a bearer of meaning, alongside the material specificity of its instances and their situated encounters.
 
-**P2.** **Meaning** appears as invariants and designed transitions recoverable by perturbation tests.
+**P2.** Perturbation tests can investigate invariants and designed transitions. Consequential differences in encounter require their own situated evidence (§4.4.1); some may be discovered without having been designed.
 
 **P3.** **Style** = perceived curvature of $\mathcal{P}$ under feature extraction $\mathcal{F}$.
 
@@ -492,6 +568,8 @@ class MaterialAdapter implements SovereignInterface:
 **P5.** **Dignity** must be conserved across personal/object/system scopes to count agency as ethical.
 
 **P6.** **Critique** should prefer protocol diffs (decisions, locks, invariants) over token aesthetics alone.
+
+**P7 (scoped, proposed).** In specified works, selective compositional determination can sustain more than one consequential reading. The proposed probe in §4.4.1 tests particular interventions; neither ambiguity nor a fluent explanation establishes the proposition on its own.
 
 # 8. Implications
 
@@ -520,7 +598,7 @@ Methods/Protocols/Influences: see **../docs/methods/METHODOLOGY\_CI.md**, **../d
 
 # 12. Conclusion — The Page Keeps the Trace
 
-Parametric authorship relocates agency to **sensitivity design under contract**. Meaning lives in the **map**, not the single mark. With a dignity-preserving governance stack and perturbation-based critique, authorship remains sovereign—even as `theMachines` and materials co-author. The fourth dimension is execution; proof is in invariants and transitions recorded by the page and the ledger.
+Parametric authorship locates consequential agency in **sensitivity design under contract**, and in the situated decisions through which a work is made, encountered and revised. The mapping carries meaning; so do the particular mark, its neighbours and the encounter that changes their relations. Landscapification makes a field available to attention. Liminalysis asks which of its possibilities remain consequential, which need greater determination, and which may be released. The fourth dimension is execution. The page and the ledger keep traces; their claims still have to meet the work.
 
 ---
 

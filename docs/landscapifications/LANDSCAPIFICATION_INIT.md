@@ -1,7 +1,7 @@
 `docs/landscapifications/LANDSCAPIFICATION_INIT.md`
 # LANDSCAPIFICATION\_INIT.md
 
-> **Version:** 0.2 (Seed Spec) • aligns with *A Pragmatics of Engagement* v3.3.3 • `theMachines`
+> **Version:** 0.3 (Seed Spec, working expansion 2026-11-28) • seeded under *A Pragmatics of Engagement* v3.3.3; reviewed against CII v4.3.0, 2026-11-28 • `theMachine(s)`
 
 ---
 
@@ -9,6 +9,8 @@
 
 **Landscapification** renders body–world continuity as a field where systems (human, social, technical) leave legible traces.
 Not illustration — practice under constraint. Not metaphysics — operational seeing.
+
+> **And yet (operator, 28 November 2026):** “Is it landscape art if it is metaphysical landscape? ;-)” Operational seeing may open metaphysical questions: what kind of world is becoming available, what counts as a thing, a boundary, an interior. Whether the seed's exclusion should be relaxed is **unruled**; the line above stands (operator ruling, 28 Nov, on [the cross-provider sceptic pass, M1](../../staging/reflections/sceptic_pass__liminalysis_2026-11-28__anthropic.md)).
 
 * Ground rules: **as-if** (function) / **if-not** (audit), **risk\_index** scaling, **sovereignty over victory**.
 * Telos: hold relation without being eaten by it.
@@ -25,6 +27,20 @@ A Landscapification is an **artifact** that encodes:
 * **Voids** (the *Empty Turn*).
 
 `artifact := f(forces, contract, residue, void)` with validation notes attached.
+
+### 1.1 A field that can change its organisation
+
+Body becoming landscape is one movement within the practice. The studio also turns the same compositional machinery towards geographical landscapes and back towards the body. Selecting, aligning, accumulating, suppressing and allowing forms to emerge travel between materials. What returns can alter the practice that sent it out. Landscape is encountered material and a way of organising relations, with neither use exhausting the other.
+
+The field need not become uniform. A fold can join while keeping its sides distinct. In [Spans](../models/spans.md), the gutter can be boundary, sensor, screen or interface. A materially persistent edge can change what it permits us to feel or do. These changes can be bodily before they have an adequate name: a constriction, an intimacy, a hesitation, a possible passage.
+
+Liminalysis attends to what may or may not become available within such relations. A more definite feature may sustain a less settled space around it; sharpening another feature may close a passage that was working. Meticulous blur and incisive care offer moves whose effects must be encountered in the particular work. Neither prescribes a universal degree of finish. An ordinary object may remain ordinary while the surrounding field reorganises.
+
+“Metaphysical landscape” is available as a productive description: ask what it lets the work disclose and what it obscures. A landscape reading need not wait for a painted horizon. At the same time, body–world continuity does not dissolve differences in vulnerability, agency or permission. A consenting person is not interchangeable with a represented body. Ethical permissions belong to actual relationships.
+
+This extends the field's legibility: something can become appreciable without becoming uniquely interpretable. A void may remain absent, a passage may remain unopened, and a reading may be released after doing its work. Encounter first; name what becomes worth naming. Leave attention for the work to answer.
+
+See [Liminalysis / Landscapification research note](../../staging/research/research__liminalysis_landscapification.md) for provenance, counter-reading and the PA integration.
 
 ---
 
@@ -137,6 +153,8 @@ contract:
 4. **paintWithScalpel** where structure demands incision and the BODY demands detail — avoid the glamour and gravity of unbounded precision or virtuosity for its own sake.
 5. **Cleaning Brushes** — maintenance pass; acknowledge residue; archive cloths if significant.
 6. **Validation Note** — 3 bullets: what holds, what’s partial, what’s deferred.
+
+**Optional return through Liminalysis.** After an uninterrupted encounter, choose one relation worth testing. Record what is felt or recognised, what remains absent or uncertain, and what one change of emphasis might enable or foreclose. Compare a reversible variation where useful. Keep a subsequent discovery distinct from a prior intention. The result may be to sharpen, soften, reorder, retain, release or stop; an explanation and a change are both optional. The complexity budget still applies.
 
 ---
 

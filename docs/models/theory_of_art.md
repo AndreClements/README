@@ -98,7 +98,7 @@ The relata are not some fixed cosmic inventory waiting to be related — they ar
 individuated *locally*, by the domain of concern doing the appreciating, and *new* is relative to that domain. 
 The elements are named by the field, not before it. This is what
 [parametric authorship](../../projects/theses/parametric_authorship.md) is the engineering, the steering, of —
-authoring the *rules* that produce a *family*, where the work is the mapping and not the mark (A1, Map-over-Mark). 
+authoring the *rules* that produce a *family*, where the mapping is one locus of the work's meaning, alongside the mark and its encounter (A1, Map-over-Mark, as scoped 28 Nov 2026). 
 A clean instance in the constellation is the 1/N layered average, eg. thirty-five
 historical images of Eve held at equal weight until a figure emerges *that none of them alone contains*. 
 The constraint is the relation-making engine. Creativity is what it does.
